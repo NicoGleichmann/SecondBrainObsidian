@@ -1,0 +1,2 @@
+- _Inhalt:_ Wie weist man was nach? Stärke mit Lugolscher Lösung (blau-schwarz), Glucose mit Fehling-Probe (ziegelrot), Proteine mit der Biuret-Reaktion (violett) und Fette mit der Fettfleckprobe.
+- _Links:_ [[Kohlenhydrate]], [[Proteine]], [[Lipide]].

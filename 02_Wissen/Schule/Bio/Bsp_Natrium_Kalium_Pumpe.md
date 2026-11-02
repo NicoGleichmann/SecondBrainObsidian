@@ -1,0 +1,2 @@
+- _Inhalt:_ Ein Carrier-Protein in Nervenzellen, das Natrium- und Kalium-Ionen transportiert. Es benötigt Energie (ATP), wobei ein Phosphatrest am Carrier bindet und ihn umklappen lässt (Konformationsänderung).
+- _Links:_ [[Aktiver Transport]], [[Carrier-Proteine]], [[Nervenzelle]].

@@ -1,0 +1,4 @@
+- Elaboration = Ausarbeitung, Verfeinerung
+  --> über das gelernte nachdenken (mit eigenen Ideen, Gedanken und Argumenten --> mit einadner verbinden)
+- beim lesen Notizen machen (und in Obsidian einfügen)
+  --> automatisch über das Gelesene nachdenken

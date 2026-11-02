@@ -1,0 +1,2 @@
+- _Inhalt:_ Pflanzen wie Mais trennen die CO2​-Fixierung räumlich auf (Mesophyll- und Bündelscheidenzellen), um bei Hitze und geschlossenen Spaltöffnungen trotzdem effektiv Fotosynthese zu betreiben. Das erste Produkt hat 4 C-Atome (Oxalacetat) statt 3.
+- _Links:_ [[Dunkelreation (Calvin-Zyklus)]], [[C3 vs. C4]]. 

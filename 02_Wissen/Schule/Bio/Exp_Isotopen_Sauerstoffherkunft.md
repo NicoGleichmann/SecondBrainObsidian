@@ -1,0 +1,2 @@
+- _Inhalt:_ Pflanzen wurden mit markiertem Wasser (H218​O) gegossen. Der freigesetzte Sauerstoff war ebenfalls markiert (18O2​). Das beweist: Der Sauerstoff bei der Fotosynthese stammt aus dem Wasser, nicht aus dem CO2​.
+- _Links:_ [[Lichtreaktion]], [[Fotolyse des Wassers]].

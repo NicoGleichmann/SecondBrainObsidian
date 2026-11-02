@@ -1,0 +1,2 @@
+- _Inhalt:_ Katalase spaltet das Zellgift Wasserstoffperoxid in Wasser und Sauerstoff (es schäumt!). Bei roher Leber passiert das sehr heftig (Aktivität 5). Wird die Leber gekocht, denaturiert das Enzym (Aktivität 1). Wird sie sauer eingelegt, sinkt die Aktivität ebenfalls (2-3), da das pH-Optimum verlassen wird.
+- _Links:_ [[Biokatalysator]], [[RGT-Regel]], [[Denaturierung]], [[pH-Optimum]].

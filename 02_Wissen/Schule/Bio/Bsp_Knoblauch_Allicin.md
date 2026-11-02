@@ -1,0 +1,2 @@
+- _Inhalt:_ Knoblauch schützt sich vor Pilzen mit Allicin. Dieses blockiert bei Hefezellen das Enzym Alkohol-Dehydrogenase, wodurch die alkoholische Gärung stoppt.
+- _Links:_ [[Enzymhemmung]], [[Gärung]].

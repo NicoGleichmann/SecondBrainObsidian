@@ -1,0 +1,2 @@
+- _Inhalt:_ Urease spaltet normalerweise Harnstoff. Gibt man _Thioharnstoff_ hinzu (der fast genauso aussieht), konkurrieren beide um das aktive Zentrum (kompetitive Hemmung). Gibt man _Bleiionen_ (Schwermetall) hinzu, wird das Enzym komplett blockiert.
+- _Links:_ [[Kompetitive Hemmung]], [[Schlüssel-Schloss-Prinzip]], [[Schwermetallvergiftung]]
