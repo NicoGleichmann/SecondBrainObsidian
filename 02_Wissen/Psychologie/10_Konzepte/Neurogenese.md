@@ -8,9 +8,6 @@ tags: [psychologie, neurobiologie, gehirn]
 ---
 # Neurogenese
 
-> [!info] Zum Einsortieren
-> Liegt in `Claude/`, weil Claude nur dort schreiben darf. Zum Verschieben nach `02_Wissen/Psychologie/10_Konzepte/` einfach die Datei ziehen.
-
 ## Kurzdefinition
 Neubildung von Nervenzellen (Neuronen) aus neuralen Stammzellen. Die **adulte Neurogenese** findet auch nach der Entwicklung statt, belegt vor allem im **Hippocampus** (Gyrus dentatus, subgranuläre Zone) und im Bulbus olfactorius.
 
